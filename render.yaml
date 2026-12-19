@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: ultimate-blockade
+    name: searchthisupmama
     runtime: node
     plan: free
     buildCommand: npm install
